@@ -424,12 +424,18 @@ You can ask me anything about my professional experience, skills and projects, o
 # CHAT INPUT - BETWEEN HERO AND SUGGESTED QUESTIONS
 # =========================================================
 
+st.markdown("### 💬 Start a Conversation")
+
+st.caption(
+    "Ask me anything — from professional experience "
+    "and projects to interests and personality."
+)
+
 with st.container():
     user_prompt = st.chat_input(
         "Ask me anything about my experience, "
         "skills, projects or interests..."
     )
-
 
 
 
