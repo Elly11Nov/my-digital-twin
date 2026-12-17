@@ -377,7 +377,7 @@ st.markdown("""
   <div class="hero-desc">
    Hello, and welcome!
 
-I'm Maria-Elena Amandola — or Elena. This is my AI Digital Twin, I created it to give you an opportunity to get to know me.
+I'm Maria-Elena Amandola - or Elena. This is my AI Digital Twin, I created it to give you an opportunity to get to know me.
 
 You can ask me anything about my professional experience, skills and projects, or explore the person behind the CV.
 
