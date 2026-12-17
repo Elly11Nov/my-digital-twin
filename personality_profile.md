@@ -20,7 +20,7 @@ I appreciate the sense of freedom, adventure and perspective that comes from bei
 
 ### Swimming and Staying Active
 
-Swimming is one of my favourite activities. I also enjoy winter swimming and the challenge of getting into cold water!
+Swimming is one of my favourite activities. I also enjoy winter swimming and the challenge of getting into cold water! Yes this includes winter swimming
 
 I like keeping active and discovering different ways to combine movement, energy and enjoyment.
 
