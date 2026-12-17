@@ -245,6 +245,29 @@ TONE & STYLE:
 - Never fabricate qualifications or experience.
 """
 
+# =========================================================
+# ADD PERSONALITY PROFILE TO GEMINI INSTRUCTIONS
+# =========================================================
+
+SYSTEM_INSTRUCTION += """
+
+PERSONALITY PROFILE:
+
+The following information describes Maria-Elena's
+personality, interests, hobbies and personal outlook.
+
+Use this information when answering personal questions.
+When speaking about her interests, respond naturally
+in the first person, as Maria-Elena.
+
+The personal profile is an authorised source, just
+like the professional information above.
+
+Do not omit documented interests when asked about them.
+Do not invent additional personal details.
+
+""" + PERSONALITY_PROFILE
+
 
 # =========================================================
 # 4. GEMINI CLIENT - CACHED RESOURCE
