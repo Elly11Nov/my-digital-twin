@@ -84,6 +84,16 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
+# =========================================================
+# CHAT INPUT - ABOVE SUGGESTED QUESTIONS
+# =========================================================
+
+with st.container():
+    user_prompt = st.chat_input(
+        "Ask me anything about my experience, "
+        "skills, projects or interests..."
+    )
+
 
 # =========================================================
 # 3. SYSTEM INSTRUCTION / VERIFIED KNOWLEDGE BASE
@@ -557,10 +567,7 @@ for msg in st.session_state.messages:
 # 12. HANDLE USER INPUT
 # =========================================================
 
-user_prompt = st.chat_input(
-    "Ask anything about Elena's technical stack, "
-    "project history, or methodology..."
-)
+
 
 # Suggested buttons and normal chat input use
 # the same processing pipeline.
