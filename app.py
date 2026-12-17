@@ -450,12 +450,6 @@ user_prompt = st.chat_input(
 
 st.markdown("#### 💡 Suggested Questions ")
 
-# =========================================================
-# 8. SUGGESTED QUESTIONS
-# =========================================================
-
-st.markdown("#### 💡 Suggested Questions ")
-
 col1, col2, col3, col4 = st.columns(4)
 
 with col1:
