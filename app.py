@@ -375,9 +375,14 @@ st.markdown("""
   <div class="hero-name">Maria-Elena Amandola</div>
   <div class="hero-tagline">AI Digital Twin — Senior Technical Writer &amp; CPRE Requirements Engineer</div>
   <div class="hero-desc">
-    Welcome! I am an interactive AI representative trained strictly on Maria-Elena's verified resume and portfolio.
-    <br><br>
-    Ask me about her experience leading Docs-as-Code pipelines, specifying REST APIs, authoring CPRE requirements, or delivering technical documentation for enterprise clients in Pharma, FinTech, and GovTech.
+   Hello, and welcome!
+
+I'm Maria-Elena Amandola — or Elena. This is my AI Digital Twin, I created it to give you an opportunity to get to know me.
+
+You can ask me anything about my professional experience, skills and projects, or explore the person behind the CV.
+
+**Where would you like to start?**
+
   </div>
   <div class="badge-container">
     <span class="badge">Docs-as-Code</span>
