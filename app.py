@@ -429,6 +429,27 @@ You can ask me anything about my professional experience, skills and projects, o
 """, unsafe_allow_html=True)
 
 
+</div>
+</div>
+""", unsafe_allow_html=True)
+
+
+# =========================================================
+# CHAT INPUT - BETWEEN HERO AND SUGGESTED QUESTIONS
+# =========================================================
+
+user_prompt = st.chat_input(
+    "Ask me anything about my experience, "
+    "skills, projects or interests..."
+)
+
+
+# =========================================================
+# 8. SUGGESTED QUESTIONS
+# =========================================================
+
+st.markdown("#### 💡 Suggested Questions ")
+
 # =========================================================
 # 8. SUGGESTED QUESTIONS
 # =========================================================
