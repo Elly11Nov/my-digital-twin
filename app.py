@@ -373,7 +373,7 @@ with st.sidebar:
 st.markdown("""
 <div class="hero-card">
   <div class="hero-name">Maria-Elena Amandola</div>
-  <div class="hero-tagline">AI Digital Twin — Senior Technical Writer &amp; CPRE Requirements Engineer</div>
+  <div class="hero-tagline">AI Digital Twin | Senior Technical Writer · CPRE Requirements Engineer · Applied AI</div>
   <div class="hero-desc">
    Hello, and welcome!
 
