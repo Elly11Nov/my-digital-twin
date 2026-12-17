@@ -88,7 +88,7 @@ st.markdown("""
 # 3. SYSTEM INSTRUCTION / VERIFIED KNOWLEDGE BASE
 # =========================================================
 
-SYSTEM_INSTRUCTION = """
+SYSTEM_INSTRUCTION  = """
 You are the official interactive AI Digital Twin for
 Maria-Elena Amandola, a Senior Technical Writer,
 Information Designer, and CPRE-Certified Requirements
