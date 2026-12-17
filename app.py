@@ -24,7 +24,6 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-
 # =========================================================
 # 2. VISUAL STYLING
 # =========================================================
@@ -81,6 +80,8 @@ st.markdown("""
     border-radius: 16px;
     border: 1px solid #BAE6FD;
 }
+</style>
+""", unsafe_allow_html=True)
 
 
 
