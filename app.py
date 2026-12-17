@@ -3,8 +3,16 @@ import time
 import streamlit as st
 from google import genai
 from google.genai import types
+from pathlib import Path
 
+# =========================================================
+# LOAD PERSONALITY PROFILE
+# =========================================================
 
+PROFILE_PATH = Path(__file__).parent / "personality_profile.md"
+
+with open(PROFILE_PATH, "r", encoding="utf-8") as f:
+    PERSONALITY_PROFILE = f.read()
 # =========================================================
 # 1. PAGE CONFIGURATION
 # =========================================================
