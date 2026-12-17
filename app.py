@@ -403,7 +403,7 @@ st.markdown("""
 I'm Maria-Elena Amandola - or Elena. This is my AI Digital Twin, I created it to give you an opportunity to get to know me.
 
 You can ask me anything about my professional experience, skills and projects, or explore the person behind the CV.
- <p>Feel free to ask as many questions as you like — the more you ask, the more you can discover. If you'd like to start a fresh conversation at any point, simply click <strong>Clear Chat History</strong> in the sidebar.</p><p><strong>Where would you like to start?
+ <p>Feel free to ask as many questions as you like — the more you ask, the more you can discover. If you'd like to start a fresh conversation at any point, simply click <strong>Clear Chat History</strong> in the sidebar.</p><p><strong>
 
 **Where would you like to start?**
 
