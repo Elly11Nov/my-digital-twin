@@ -81,18 +81,7 @@ st.markdown("""
     border-radius: 16px;
     border: 1px solid #BAE6FD;
 }
-</style>
-""", unsafe_allow_html=True)
 
-# =========================================================
-# CHAT INPUT - ABOVE SUGGESTED QUESTIONS
-# =========================================================
-
-with st.container():
-    user_prompt = st.chat_input(
-        "Ask me anything about my experience, "
-        "skills, projects or interests..."
-    )
 
 
 # =========================================================
