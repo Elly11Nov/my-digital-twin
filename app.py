@@ -433,7 +433,7 @@ with st.container():
 
 
 # =========================================================
-# 9. CONVERSATION HISTORY
+# 8. CONVERSATION HISTORY
 # =========================================================
 
 def build_conversation_history(messages):
@@ -469,7 +469,7 @@ def build_conversation_history(messages):
 
 
 # =========================================================
-# 10. GEMINI STREAMING RESPONSE
+# 9. GEMINI STREAMING RESPONSE
 # =========================================================
 
 MODEL_NAME = "gemini-3.5-flash-lite"
@@ -503,7 +503,7 @@ def stream_gemini_response(client, messages):
 
 
 # =========================================================
-# 11. DISPLAY EXISTING CONVERSATION
+# 10. DISPLAY EXISTING CONVERSATION
 # =========================================================
 
 for msg in st.session_state.messages:
@@ -513,7 +513,7 @@ for msg in st.session_state.messages:
 
 
 # =========================================================
-# 12. HANDLE USER INPUT
+# 11. HANDLE USER INPUT
 # =========================================================
 
 
@@ -590,7 +590,7 @@ if user_prompt:
             if st.session_state.messages and st.session_state.messages[-1].get("role") == "user":
                 st.session_state.messages.pop()
     # =========================================================
-# 8. SUGGESTED QUESTIONS
+# 12. SUGGESTED QUESTIONS
 # =========================================================
 
 st.markdown("#### 💡 Suggested Questions ")
