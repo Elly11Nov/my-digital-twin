@@ -775,57 +775,5 @@ if user_prompt:
             # Keep the conversation history consistent after a failed request.
             if st.session_state.messages and st.session_state.messages[-1].get("role") == "user":
                 st.session_state.messages.pop()
-    # =========================================================
-# 12. SUGGESTED QUESTIONS
-# =========================================================
-
-st.markdown("#### 💡 Suggested Questions ")
-
-col1, col2, col3, col4 = st.columns(4)
-
-with col1:
-    if st.button(
-        "🛠️ Docs-as-Code & REST APIs",
-        use_container_width=True
-    ):
-        st.session_state.pending_prompt = (
-            "Where and what is Elena's experience with "
-            "Docs-as-Code, REST APIs, and developer portals?"
-        )
-
-with col2:
-    if st.button(
-        "📋 CPRE Requirements Engineering",
-        use_container_width=True
-    ):
-        st.session_state.pending_prompt = (
-            "How does Elena integrate CPRE Requirements "
-            "Engineering (IREB) into technical documentation?"
-        )
-
-with col3:
-    if st.button(
-        "🏛️ Enterprise Software - SaaS and Pharma",
-        use_container_width=True
-    ):
-        st.session_state.pending_prompt = (
-            "What high-impact projects has Elena delivered "
-            "for enterprise clients like Roche, Novartis, "
-            "Appfire, and Deutsche Bank?"
-        )
-with col4:
-    if st.button(
-        "✨ Get to Know Me",
-        use_container_width=True
-    ):
-        st.session_state.pending_prompt = (
-            "I'd like to get to know you beyond your "
-            "professional experience. Tell me about "
-            "your personality, interests, what inspires "
-            "your curiosity and what you enjoy doing "
-            "outside work."
-        )
-
-st.markdown("---")
-
+    
 
