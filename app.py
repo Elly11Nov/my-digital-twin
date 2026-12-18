@@ -582,13 +582,17 @@ with st.container():
 # 8. SUGGESTED QUESTIONS FOR RECRUITERS
 # =========================================================
 
+
 st.markdown("#### 💡 Suggested Questions")
 
 col1, col2, col3, col4, col5 = st.columns(5)
 
 with col1:
-    if st.button("👤 Professional Background",
-                 use_container_width=True):
+    if st.button(
+        "👤 Professional Background",
+        use_container_width=True,
+        key="suggested_professional_background"
+    ):
         st.session_state.pending_prompt = (
             "Can you summarise Elena's professional "
             "background, career progression and main "
@@ -596,8 +600,11 @@ with col1:
         )
 
 with col2:
-    if st.button("⚙️ Key Skills",
-                 use_container_width=True):
+    if st.button(
+        "⚙️ Key Skills",
+        use_container_width=True,
+        key="suggested_key_skills"
+    ):
         st.session_state.pending_prompt = (
             "What are Elena's key technical writing, "
             "API documentation, requirements engineering "
@@ -606,8 +613,11 @@ with col2:
         )
 
 with col3:
-    if st.button("📂 Projects & Achievements",
-                 use_container_width=True):
+    if st.button(
+        "📂 Projects & Achievements",
+        use_container_width=True,
+        key="suggested_projects_achievements"
+    ):
         st.session_state.pending_prompt = (
             "Tell me about Elena's most relevant projects "
             "and achievements, including her role and "
@@ -615,8 +625,11 @@ with col3:
         )
 
 with col4:
-    if st.button("🤝 Working & Collaboration",
-                 use_container_width=True):
+    if st.button(
+        "🤝 Working & Collaboration",
+        use_container_width=True,
+        key="suggested_working_collaboration"
+    ):
         st.session_state.pending_prompt = (
             "How does Elena approach working with teams, "
             "stakeholders, subject matter experts and "
@@ -625,8 +638,11 @@ with col4:
         )
 
 with col5:
-    if st.button("✨ Get to Know Me",
-                 use_container_width=True):
+    if st.button(
+        "✨ Get to Know Me",
+        use_container_width=True,
+        key="suggested_get_to_know_me"
+    ):
         st.session_state.pending_prompt = (
             "I'd like to get to know you beyond your "
             "professional experience. Tell me about "
