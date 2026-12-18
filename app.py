@@ -660,6 +660,33 @@ st.markdown("---")
 
 MODEL_NAME = "gemini-3.5-flash-lite"
 
+def build_conversation_history(messages):
+    """
+    Convert Streamlit chat messages into Gemini
+    conversation history.
+    """
+    contents = []
+
+    for message in messages:
+        role = (
+            "model"
+            if message["role"] == "assistant"
+            else "user"
+        )
+
+        contents.append(
+            types.Content(
+                role=role,
+                parts=[
+                    types.Part.from_text(
+                        text=message["content"]
+                    )
+                ]
+            )
+        )
+
+    return contents
+
 
 def stream_gemini_response(client, messages):
     """
