@@ -577,36 +577,60 @@ with st.container():
 # 8. CONVERSATION HISTORY
 # =========================================================
 
-def build_conversation_history(messages):
-    """
-    Convert Streamlit messages into Gemini conversation
-    format. Keep the most recent 12 messages.
-    """
+st.markdown("#### 💡 Suggested Questions for Recruiters")
 
-    recent_messages = messages[-12:]
+col1, col2, col3, col4, col5 = st.columns(5)
 
-    contents = []
-
-    for msg in recent_messages:
-
-        role = (
-            "model"
-            if msg["role"] == "assistant"
-            else "user"
+with col1:
+    if st.button("👤 Professional Background",
+                 use_container_width=True):
+        st.session_state.pending_prompt = (
+            "Can you summarise Elena's professional "
+            "background, career progression and main "
+            "areas of expertise?"
         )
 
-        contents.append({
-            "role": role,
-            "parts": [
-                {"text": msg["content"]}
-            ]
-        })
+with col2:
+    if st.button("⚙️ Key Skills",
+                 use_container_width=True):
+        st.session_state.pending_prompt = (
+            "What are Elena's key technical writing, "
+            "API documentation, requirements engineering "
+            "and applied AI skills? Give examples from "
+            "her verified experience."
+        )
 
-    # Gemini conversations should begin with a user message.
-    while contents and contents[0]["role"] != "user":
-        contents.pop(0)
+with col3:
+    if st.button("📂 Projects & Achievements",
+                 use_container_width=True):
+        st.session_state.pending_prompt = (
+            "Tell me about Elena's most relevant projects "
+            "and achievements, including her role and "
+            "contributions. Use only verified information."
+        )
 
-    return contents
+with col4:
+    if st.button("🤝 Working & Collaboration",
+                 use_container_width=True):
+        st.session_state.pending_prompt = (
+            "How does Elena approach working with teams, "
+            "stakeholders, subject matter experts and "
+            "cross-functional collaborators? Give examples "
+            "where available."
+        )
+
+with col5:
+    if st.button("✨ Get to Know Me",
+                 use_container_width=True):
+        st.session_state.pending_prompt = (
+            "I'd like to get to know you beyond your "
+            "professional experience. Tell me about "
+            "your personality, interests, what inspires "
+            "your curiosity and what you enjoy doing "
+            "outside work."
+        )
+
+st.markdown("---")
 
 
 # =========================================================
