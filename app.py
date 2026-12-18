@@ -577,7 +577,12 @@ with st.container():
 # 8. CONVERSATION HISTORY
 # =========================================================
 
-st.markdown("#### 💡 Suggested Questions for Recruiters")
+
+# =========================================================
+# 8. SUGGESTED QUESTIONS FOR RECRUITERS
+# =========================================================
+
+st.markdown("#### 💡 Suggested Questions")
 
 col1, col2, col3, col4, col5 = st.columns(5)
 
