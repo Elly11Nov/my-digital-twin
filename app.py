@@ -80,6 +80,115 @@ st.markdown("""
     border-radius: 16px;
     border: 1px solid #BAE6FD;
 }
+
+/* NEW HERO DESIGN */
+.hero-banner {
+    position: relative;
+    min-height: 230px;
+    padding: 30px 35px;
+    border-radius: 18px;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(235,246,255,0.96) 0%,
+            rgba(235,246,255,0.80) 45%,
+            rgba(235,246,255,0.05) 100%
+        ),
+        url("https://raw.githubusercontent.com/Elly11Nov/elena-ai-portfolio/main/assets/mountains_constellation.png");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+}
+
+.hero-identity {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.hero-monogram {
+    width: 82px;
+    height: 82px;
+    min-width: 82px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #19B6C5, #0876C5);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 800;
+    border: 4px solid rgba(255,255,255,0.8);
+    box-shadow: 0 4px 14px rgba(0,100,160,0.2);
+}
+
+.hero-banner .hero-name {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #10234B;
+    margin: 0;
+}
+
+.hero-banner .hero-tagline {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #0876C5;
+    margin-top: 5px;
+}
+
+.hero-availability {
+    display: inline-block;
+    background: #DCFCE7;
+    color: #15803D;
+    border: 1px solid #BBF7D0;
+    border-radius: 20px;
+    padding: 5px 13px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+.hero-subtitle {
+    color: #33476A;
+    font-size: 0.95rem;
+    margin-top: 9px;
+}
+
+@media (max-width: 700px) {
+    .hero-banner {
+        padding: 22px;
+        background-position: 65% center;
+    }
+
+    .hero-identity {
+        gap: 12px;
+    }
+
+    .hero-monogram {
+        width: 60px;
+        height: 60px;
+        min-width: 60px;
+        font-size: 1.5rem;
+    }
+
+    .hero-banner .hero-name {
+        font-size: 1.6rem;
+    }
+
+    .hero-banner .hero-tagline {
+        font-size: 0.9rem;
+    }
+}
+
 </style>
 """, unsafe_allow_html=True)
 
